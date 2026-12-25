@@ -1,0 +1,9 @@
+# Secrets live in /etc/secrets on the host, never in this repo.
+*.env
+*.env.*
+*.key
+*.pem
+secrets/
+
+result
+result-*
